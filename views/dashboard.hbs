@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset='utf-8'>
+  <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+  <title>Page Title</title>
+  <meta name='viewport' content='width=device-width, initial-scale=1'>
+ <link rel="stylesheet" href="style.css">
+  <script src='main.js'></script>
+</head>
+<body>
+  <div class="dashboard">
+<link rel="stylesheet" href="style.css">
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2 class="logo">TSS</h2>
+    <ul>
+      <li><a href="/dashboard">Dashboard</a></li>
+      <li><a href="/record">Profile</a></li>
+      <li><a href="#">Settings</a></li>
+      <li><a href="/login" class="logout">Logout</a></li>
+    </ul>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main">
+    <header class="header">
+      <h1>Welcome, {{user.name}}</h1>
+      <p>{{user.email}}</p>
+    </header>
+
+    <section class="cards">
+      <div class="card">
+        <h3>Users</h3>
+        <p>120</p>
+      </div>
+
+      <div class="card">
+        <h3>Messages</h3>
+        <p>45</p>
+      </div>
+
+      <div class="card">
+        <h3>Reports</h3>
+        <p>8</p>
+      </div>
+    </section>
+  </main>
+
+</div>
+
+</body>
+</html>
